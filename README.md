@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**priyaaswal68/priyaaswal68** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I am Priya Aswal! 👋
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- BCA First Year Student at K.R. Mangalam University, Gurugram.
+- Currently learning Python, HTML, CSS, Linux and Git/GitHub.
+- Interested in Web Development, Artificial Intelligence and Data Science.
+- Passionate about learning new technologies and improving my programming skills.
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python, HTML, CSS |
+| Tools | Git, GitHub, VS Code, Jupyter Notebook |
+| Platforms | Linux Terminal |
+| Concepts | Web Development, Programming Fundamentals |
+
+## Featured Projects
+
+- **Personal Portfolio Website**
+  - Created using HTML and CSS.
+- **Python Programming Assignments**
+  - Practised Python programming concepts and problem-solving.
+
+## Currently Working On
+
+- Improving my Python programming skills.
+- Learning web development.
+- Building new academic projects.
+
+## Connect With Me
+
+- **GitHub:** [priyaaswal68](https://github.com/priyaaswal68)
+- **LinkedIn:** Add your LinkedIn profile URL after creating it.
+- **Email:** priyaaswal68@gmail.com
